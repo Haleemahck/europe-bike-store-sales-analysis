@@ -1,4 +1,4 @@
-# 🚲 Europe Bike Store Sales & Profitability Analysis (2011–2016)
+#  Europe Bike Store Sales & Profitability Analysis (2011–2016)
 
 An end-to-end data auditing, feature engineering, and interactive business intelligence dashboard built in **Microsoft Excel** analyzing **112,036** retail transactions across six countries from **2011 to 2016**.
 
@@ -6,7 +6,7 @@ An end-to-end data auditing, feature engineering, and interactive business intel
 
 ---
 
-## 🎯 Business Problem & Objectives
+##  Business Problem & Objectives
 Between **2011 and 2016**, a multi-country cycling retailer experienced strong top-line growth alongside seasonal fluctuations and varying profit margins across its three core product lines (**Bikes, Accessories, and Clothing**). This project answers four core business questions:
 
 1. **Multi-Year Growth & Trends (2011–2016):** How have annual revenue and net profit evolved over six years, and which years drove peak performance?
@@ -16,7 +16,7 @@ Between **2011 and 2016**, a multi-country cycling retailer experienced strong t
 
 ---
 
-## 🧹 Data Auditing & Feature Engineering
+##  Data Auditing & Feature Engineering
 Before constructing PivotTables and interactive visuals, the raw dataset (`112,036` records) underwent rigorous validation:
 * **Duplicate & Completeness Audit:** Verified data integrity across all `112,036` records (`0` duplicate rows; `0` missing values across date, demographic, and financial fields).
 * **Financial Verification (`Verified_Profit`):** Audited pre-existing profit figures by engineering `Verified_Profit = Revenue - Cost` (`$84,826,772` total revenue; `$32,046,239` verified net profit).
@@ -25,7 +25,7 @@ Before constructing PivotTables and interactive visuals, the raw dataset (`112,0
 
 ---
 
-## 💡 Key Business Insights
+##  Key Business Insights
 * **Strong Multi-Year Expansion:** Total revenue reached **$84.83M** with **$32.05M** in verified profit (**37.8% margin**), surging sharply in **2013** and peaking in **2015** (**$19.95M** revenue) and **2016** (**$17.72M** in half-year volume).
 * **Product Profit Drivers:** **Bikes** generated the vast majority of profit—led by **Road Bikes** and **Mountain Bikes**—while **Tires and Tubes** and **Helmets** anchored high-frequency **Accessories** profitability.
 * **Geographic Concentration:** The **United States** (**$27.78M** revenue) and **Australia** (**$21.30M** revenue) served as the primary growth engines, generating over **57%** of total company sales, followed by the **United Kingdom**, **Germany**, **France**, and **Canada**.
@@ -33,13 +33,13 @@ Before constructing PivotTables and interactive visuals, the raw dataset (`112,0
 
 ---
 
-## 🛠️ Excel Skills & Features Demonstrated
+##  Excel Skills & Features Demonstrated
 * **Data Auditing & Formulas:** `SUM`, `COUNTA`, Financial Verification (`Revenue - Cost`), and `Profit Margin %` calculations across 112k+ rows.
 * **Interactive Dashboarding:** Dynamic PivotTables, Multi-Series Line Charts, Grouped Horizontal Bar Charts, Clustered Column Charts, KPI Summary Cards, and **Multi-Chart Connected Slicers** (`Year`, `Product_Category`, `Country`, `Customer_Gender`).
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 * `Europe-Bike-Sales.xlsx` — Cleaned dataset, PivotTables, and interactive Dashboard.
 * `dashboard.png` — High-resolution preview of the completed Excel dashboard.
 * `README.md` — Project documentation, data audit log, and strategic insights.
